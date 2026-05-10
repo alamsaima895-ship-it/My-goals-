@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>✦ my goals</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0d0b0e;
+  --surface: rgba(255,255,255,0.03);
+  --border: rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.13);
+  --text: #e8e0d8;
+  --muted: #5e585f;
+  --muted2: #241e26;
+  --cream: #d8cfc0;
+  --rose: #c4a0a8;
+  --sage: #8aaa8a;
+  --gold: #c4a96a;
+  --purple: #9b7ab8;
+  --clay: #c4896a;
+}
+body {
+  background: var(--bg); color: var(--text);
+  font-family: 'Crimson Text', Georgia, serif;
+  min-height: 100vh; overflow-x: hidden;
+}
+body::after {
+  content: ''; position: fixed; inset: 0; z-index: 9999; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.05; mix-blend-mode: overlay;
+}
+.bg-layer { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.blob { position: absolute; border-radius: 50%; filter: blur(100px); animation: drift 22s ease-in-out infinite alternate; }
+.b1 { width:650px;height:550px;background:#1e1028;top:-180px;left:-140px;opacity:0.95; }
+.b2 { width:500px;height:500px;background:#18101e;top:30%;right:-180px;opacity:0.8;animation-duration:28s;animation-delay:-9s; }
+.b3 { width:450px;height:380px;background:#160e1a;bottom:-80px;left:22%;opacity:0.9;animation-duration:25s;animation-delay:-14s; }
+@keyframes drift {
+  0%{transform:translate(0,0) scale(1)} 50%{transform:translate(35px,-22px) scale(1.06)} 100%{transform:translate(-18px,18px) scale(0.94)}
+}
+.botanical { position: fixed; pointer-events: none; z-index: 1; opacity: 0.055; }
+.bot-tl { top:-30px;left:-30px;width:300px;transform:rotate(-12deg); }
+.bot-br { bottom:-30px;right:-30px;width:260px;transform:rotate(168deg); }
+
+.wrap { position:relative;z-index:2;max-width:700px;margin:0 auto;padding:50px 22px 100px; }
+
+header { text-align:center;margin-bottom:52px;animation:riseIn 1s cubic-bezier(.16,1,.3,1) both; }
+.eyebrow { font-style:italic;font-size:12px;color:var(–muted);letter-spacing:0.28em;margin-bottom:10px;display:flex;align-items:center;justify-content:center;gap:12px; }
+.eyebrow::before,.eyebrow::after { content:’’;width:36px;height:1px; }
+.eyebrow::before { background:linear-gradient(90deg,transparent,var(–muted)); }
+.eyebrow::after  { background:linear-gradient(90deg,var(–muted),transparent); }
+h1 { font-family:‘Playfair Display’,serif;font-size:clamp(54px,10vw,88px);font-weight:900;letter-spacing:-1px;line-height:0.88;color:var(–cream);text-shadow:0 0 80px rgba(180,150,130,0.12); }
+h1 em { font-style:italic;color:var(–rose);display:block;font-size:0.58em;font-weight:400;letter-spacing:0.04em;margin-top:4px; }
+.hdate { margin-top:14px;font-style:italic;font-size:13px;color:var(–muted);letter-spacing:0.1em;display:flex;align-items:center;justify-content:center;gap:10px; }
+.hdate span { opacity:0.45; }
+
+/* period notice */
+.notice {
+background: rgba(196,160,168,0.06);
+border: 1px solid rgba(196,160,168,0.15);
+border-radius: 14px; padding: 14px 18px;
+font-style: italic; font-size: 13px; color: var(–rose);
+letter-spacing: 0.05em; text-align: center;
+margin-bottom: 44px;
+animation: riseIn 0.8s cubic-bezier(.16,1,.3,1) 0.1s both;
+}
+.notice span { color: var(–muted); font-size: 11px; display: block; margin-top: 3px; }
+
+.orb-section { display:flex;justify-content:center;margin-bottom:56px;animation:riseIn 0.9s cubic-bezier(.16,1,.3,1) 0.15s both; }
+.orb { position:relative;width:150px;height:150px; }
+.orb svg { transform:rotate(-90deg); }
+.orb-inner { position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center; }
+.orb-num { font-family:‘Playfair Display’,serif;font-size:38px;font-weight:900;color:var(–cream);line-height:1; }
+.orb-sub { font-style:italic;font-size:10px;color:var(–muted);letter-spacing:0.15em;margin-top:2px; }
+.orb-msg { text-align:center;margin-top:10px;font-style:italic;font-size:13px;color:var(–muted);letter-spacing:0.06em; }
+
+.sec-lbl { font-family:‘Playfair Display’,serif;font-style:italic;font-size:11px;letter-spacing:0.28em;text-transform:uppercase;color:var(–muted);display:flex;align-items:center;gap:14px;margin-bottom:18px; }
+.sec-lbl::before { content:‘❧’;font-style:normal;color:var(–rose);opacity:0.65;letter-spacing:0;font-size:15px; }
+.sec-lbl::after  { content:’’;flex:1;height:1px;background:linear-gradient(90deg,var(–muted2),transparent); }
+.sec { margin-bottom:48px; }
+
+.card { background:var(–surface);border:1px solid var(–border);border-radius:18px;padding:22px 24px;backdrop-filter:blur(20px);position:relative;overflow:hidden;transition:transform 0.3s cubic-bezier(.16,1,.3,1),border-color 0.3s,box-shadow 0.3s;animation:riseIn 0.8s cubic-bezier(.16,1,.3,1) both;margin-bottom:10px; }
+.card::before { content:’’;position:absolute;inset:0;border-radius:18px;background:radial-gradient(ellipse at 10% 10%,rgba(255,255,255,0.022) 0%,transparent 55%);pointer-events:none; }
+.card:hover { transform:translateY(-2px);border-color:rgba(255,255,255,0.1);box-shadow:0 18px 55px rgba(0,0,0,0.45); }
+
+.two-col { display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px; }
+@media(max-width:500px){ .two-col{grid-template-columns:1fr;} }
+
+.metric-card { background:var(–surface);border:1px solid var(–border);border-radius:18px;padding:20px 22px;backdrop-filter:blur(20px);position:relative;overflow:hidden;transition:transform 0.3s cubic-bezier(.16,1,.3,1),border-color 0.3s,box-shadow 0.3s;animation:riseIn 0.8s cubic-bezier(.16,1,.3,1) both; }
+.metric-card::before { content:’’;position:absolute;inset:0;border-radius:18px;background:radial-gradient(ellipse at 10% 10%,rgba(255,255,255,0.022) 0%,transparent 55%);pointer-events:none; }
+.metric-card:hover { transform:translateY(-2px);border-color:rgba(255,255,255,0.1);box-shadow:0 18px 55px rgba(0,0,0,0.45); }
+.metric-card:nth-child(1){animation-delay:0.04s} .metric-card:nth-child(2){animation-delay:0.1s}
+
+.clbl { font-style:italic;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(–muted);margin-bottom:14px; }
+.big { font-family:‘Playfair Display’,serif;font-size:46px;font-weight:900;line-height:1;color:var(–cream);display:flex;align-items:baseline;gap:5px; }
+.big input[type=number] { background:transparent;border:none;outline:none;font-family:inherit;font-size:inherit;font-weight:inherit;color:inherit;width:100px;-moz-appearance:textfield;caret-color:var(–sage); }
+.big input::-webkit-outer-spin-button,.big input::-webkit-inner-spin-button { -webkit-appearance:none; }
+.unit { font-size:13px;color:var(–muted);font-style:italic; }
+.csub { font-style:italic;font-size:11px;color:var(–muted);margin-top:5px; }
+.pw { margin-top:14px; }
+.pm { display:flex;justify-content:space-between;font-size:10px;font-style:italic;color:var(–muted);margin-bottom:6px; }
+.pt { height:2px;background:rgba(255,255,255,0.05);border-radius:99px;overflow:visible;position:relative; }
+.pf { height:100%;border-radius:99px;transition:width 1.5s cubic-bezier(.16,1,.3,1);position:relative; }
+.pf::after { content:’’;position:absolute;right:-2px;top:50%;transform:translateY(-50%);width:7px;height:7px;border-radius:50%;background:inherit;box-shadow:0 0 10px 1px currentColor; }
+.p-sage   { background:linear-gradient(90deg,rgba(138,170,138,0.25),var(–sage)); }
+.p-clay   { background:linear-gradient(90deg,rgba(196,137,106,0.25),var(–clay)); }
+.p-gold   { background:linear-gradient(90deg,rgba(196,169,106,0.25),var(–gold)); }
+.p-rose   { background:linear-gradient(90deg,rgba(196,160,168,0.25),var(–rose)); }
+
+.workout-done-banner { display:none;align-items:center;gap:8px;margin-top:10px;font-style:italic;font-size:12px;color:var(–clay);letter-spacing:0.06em; }
+.workout-done-banner.show { display:flex; }
+
+.drops { display:flex;gap:6px;margin-top:12px;flex-wrap:wrap; }
+.drop { width:28px;height:34px;cursor:pointer;transition:all 0.2s cubic-bezier(.16,1,.3,1); }
+.drop svg { width:100%;height:100%; }
+.drop:hover { transform:scale(1.12) translateY(-2px); }
+
+.goal-item { display:flex;align-items:center;gap:14px;padding:15px 18px;background:rgba(255,255,255,0.025);border:1px solid var(–border);border-radius:13px;margin-bottom:9px;transition:all 0.22s cubic-bezier(.16,1,.3,1);cursor:pointer; }
+.goal-item:hover { background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.1);transform:translateX(4px); }
+.goal-item:last-child { margin-bottom:0; }
+.gcheck { width:22px;height:22px;border:1px solid var(–border2);border-radius:6px;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:all 0.22s;font-size:11px; }
+.gcheck.done { background:var(–rose);border-color:var(–rose);color:#0d0b0e;box-shadow:0 0 14px rgba(196,160,168,0.35); }
+.goal-left { flex:1; }
+.goal-title { font-size:16px;transition:all 0.2s;letter-spacing:0.01em; }
+.goal-title.done { color:var(–muted);text-decoration:line-through; }
+.goal-note { font-style:italic;font-size:11px;color:var(–muted);margin-top:1px;letter-spacing:0.05em; }
+.goal-icon { font-size:18px;flex-shrink:0;opacity:0.7; }
+
+.save-btn { width:100%;margin-top:20px;background:transparent;border:1px solid rgba(196,160,168,0.3);border-radius:14px;padding:14px;font-family:‘Crimson Text’,serif;font-style:italic;font-size:15px;color:var(–rose);letter-spacing:0.1em;cursor:pointer;transition:all 0.25s; }
+.save-btn:hover { background:rgba(196,160,168,0.07);border-color:rgba(196,160,168,0.55);transform:translateY(-1px); }
+.save-confirm { text-align:center;font-style:italic;font-size:12px;color:var(–sage);margin-top:10px;min-height:18px;letter-spacing:0.1em;transition:opacity 0.4s; }
+
+/* graph */
+.graph-card { background:var(–surface);border:1px solid var(–border);border-radius:18px;padding:26px 24px;backdrop-filter:blur(20px);position:relative;overflow:hidden;animation:riseIn 0.8s cubic-bezier(.16,1,.3,1) 0.1s both; }
+.graph-card::before { content:’’;position:absolute;inset:0;border-radius:18px;background:radial-gradient(ellipse at 10% 10%,rgba(255,255,255,0.022) 0%,transparent 55%);pointer-events:none; }
+.graph-header { display:flex;justify-content:space-between;align-items:center;margin-bottom:22px; }
+.graph-title { font-family:‘Playfair Display’,serif;font-style:italic;font-size:18px;color:var(–cream); }
+.graph-nav { display:flex;align-items:center;gap:10px; }
+.graph-month-lbl { font-style:italic;font-size:12px;color:var(–muted);letter-spacing:0.12em; }
+.nav-btn { background:none;border:1px solid var(–border);border-radius:8px;padding:4px 10px;color:var(–muted);cursor:pointer;font-size:13px;transition:all 0.2s; }
+.nav-btn:hover { border-color:var(–rose);color:var(–rose); }
+.graph-wrap { position:relative;width:100%;height:180px; }
+canvas#monthChart { width:100%!important;height:180px!important; }
+.graph-legend { display:flex;gap:18px;margin-top:16px;flex-wrap:wrap; }
+.leg-item { display:flex;align-items:center;gap:6px;font-style:italic;font-size:11px;color:var(–muted);letter-spacing:0.06em; }
+.leg-dot { width:8px;height:8px;border-radius:50%;flex-shrink:0; }
+.graph-stats { display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px; }
+.gstat { background:rgba(255,255,255,0.025);border:1px solid var(–border);border-radius:12px;padding:14px 16px;text-align:center; }
+.gstat-num { font-family:‘Playfair Display’,serif;font-size:28px;font-weight:700;color:var(–cream);line-height:1; }
+.gstat-lbl { font-style:italic;font-size:10px;color:var(–muted);margin-top:4px;letter-spacing:0.1em; }
+
+.deco { text-align:center;color:var(–muted);opacity:0.35;font-size:14px;letter-spacing:0.6em;margin:44px 0; }
+.footer { text-align:center;margin-top:48px;font-style:italic;font-size:12px;color:var(–muted);letter-spacing:0.18em;opacity:0.45; }
+
+@keyframes riseIn { from{opacity:0;transform:translateY(22px)} to{opacity:1;transform:translateY(0)} }
+::-webkit-scrollbar { width:3px; }
+::-webkit-scrollbar-track { background:transparent; }
+::-webkit-scrollbar-thumb { background:var(–muted2);border-radius:99px; }
+</style>
+
+</head>
+<body>
+
+<div class="bg-layer">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+</div>
+
+<svg class="botanical bot-tl" viewBox="0 0 300 320" fill="none">
+  <path d="M150 300 C150 300 45 210 28 118 C11 26 80 0 150 45 C220 0 289 26 272 118 C255 210 150 300 150 300Z" stroke="#d8cfc0" stroke-width="1.2" fill="none"/>
+  <path d="M150 300 L150 45" stroke="#d8cfc0" stroke-width="0.7"/>
+  <ellipse cx="115" cy="130" rx="38" ry="16" transform="rotate(-28 115 130)" stroke="#d8cfc0" stroke-width="0.9" fill="none"/>
+  <ellipse cx="185" cy="165" rx="32" ry="14" transform="rotate(22 185 165)" stroke="#d8cfc0" stroke-width="0.9" fill="none"/>
+  <ellipse cx="105" cy="200" rx="26" ry="11" transform="rotate(-48 105 200)" stroke="#d8cfc0" stroke-width="0.7" fill="none"/>
+  <circle cx="150" cy="47" r="5" stroke="#d8cfc0" stroke-width="0.9" fill="none"/>
+</svg>
+<svg class="botanical bot-br" viewBox="0 0 260 280" fill="none">
+  <path d="M130 260 C130 260 38 178 22 98 C6 18 70 -4 130 38 C190 -4 254 18 238 98 C222 178 130 260 130 260Z" stroke="#d8cfc0" stroke-width="1.2" fill="none"/>
+  <path d="M130 260 L130 38" stroke="#d8cfc0" stroke-width="0.7"/>
+  <ellipse cx="100" cy="118" rx="34" ry="14" transform="rotate(-28 100 118)" stroke="#d8cfc0" stroke-width="0.9" fill="none"/>
+  <ellipse cx="162" cy="150" rx="28" ry="12" transform="rotate(22 162 150)" stroke="#d8cfc0" stroke-width="0.9" fill="none"/>
+</svg>
+
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">✦ · ✦ · ✦</div>
+    <h1>My Goals<em>daily intentions</em></h1>
+    <div class="hdate"><span>✦</span><span id="dateStr">—</span><span>✦</span></div>
+  </header>
+
+  <!-- Period notice -->
+
+  <div class="notice">
+    🌸 &nbsp; resting from prayer & Quran this week
+    <span>be gentle with yourself — your body is doing something sacred too ✦</span>
+  </div>
+
+  <!-- Score orb -->
+
+  <div class="orb-section">
+    <div>
+      <div class="orb">
+        <svg width="150" height="150" viewBox="0 0 150 150">
+          <circle cx="75" cy="75" r="60" stroke="rgba(255,255,255,0.05)" stroke-width="6" fill="none"/>
+          <circle id="orbRing" cx="75" cy="75" r="60" stroke="url(#og)" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="376.99" stroke-dashoffset="377"/>
+          <defs>
+            <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#c4a0a8"/>
+              <stop offset="50%" stop-color="#c4a96a"/>
+              <stop offset="100%" stop-color="#8aaa8a"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="orb-inner">
+          <div class="orb-num" id="orbNum">0</div>
+          <div class="orb-sub">of 5 done</div>
+        </div>
+      </div>
+      <div class="orb-msg" id="orbMsg">; start your day with intention</div>
+    </div>
+  </div>
+
+  <!-- MOVEMENT -->
+
+  <div class="sec">
+    <div class="sec-lbl">movement</div>
+    <div class="two-col">
+      <div class="metric-card">
+        <div class="clbl">steps today</div>
+        <div class="big"><input type="number" id="stepsVal" value="0" min="0" max="99999" oninput="updSteps()"><span class="unit">steps</span></div>
+        <div class="csub" id="stepsSub">goal · 6,000 steps</div>
+        <div class="pw">
+          <div class="pm"><span>progress</span><span id="stepsPct">0%</span></div>
+          <div class="pt"><div class="pf p-sage" id="stepsBar" style="width:0%"></div></div>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="clbl" style="justify-content:space-between;display:flex;align-items:center;">
+          workout
+          <button id="restBtn" onclick="togRest()" style="background:rgba(196,137,106,0.08);border:1px solid rgba(196,137,106,0.2);border-radius:99px;padding:3px 12px;font-family:'Crimson Text',serif;font-style:italic;font-size:10px;color:var(--clay);cursor:pointer;letter-spacing:0.1em;transition:all 0.2s;">rest day</button>
+        </div>
+        <div id="workoutActive">
+          <div class="big"><input type="number" id="workoutVal" value="0" min="0" max="300" oninput="updWorkout()"><span class="unit">min</span></div>
+          <div class="csub" id="workoutSub">goal · 30 min</div>
+          <div class="pw">
+            <div class="pm"><span>progress</span><span id="workoutPct">0%</span></div>
+            <div class="pt"><div class="pf p-clay" id="workoutBar" style="width:0%"></div></div>
+          </div>
+          <div class="workout-done-banner" id="workoutBanner">✦ workout complete</div>
+        </div>
+        <div id="restDayView" style="display:none;text-align:center;padding:14px 0;">
+          <div style="font-size:28px;margin-bottom:6px;">🌿</div>
+          <div style="font-family:'Playfair Display',serif;font-size:18px;color:var(--cream);font-style:italic;">rest day</div>
+          <div style="font-style:italic;font-size:11px;color:var(--muted);margin-top:4px;letter-spacing:0.06em;">recovery is part of the process ✦</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WATER -->
+
+  <div class="sec">
+    <div class="sec-lbl">hydration</div>
+    <div class="card">
+      <div class="clbl">water intake · goal 3L</div>
+      <div style="display:flex;align-items:center;gap:16px">
+        <div class="big"><input type="number" id="waterVal" value="0" min="0" max="3" step="0.25" oninput="updWater()"><span class="unit">L</span></div>
+        <div style="font-style:italic;font-size:12px;color:var(--muted);margin-top:4px" id="waterSub">3L to go</div>
+      </div>
+      <div class="drops" id="drops"></div>
+      <div class="pw" style="margin-top:14px">
+        <div class="pm"><span>progress</span><span id="waterPct">0%</span></div>
+        <div class="pt"><div class="pf p-gold" id="waterBar" style="width:0%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="deco">· · ✦ · ·</div>
+
+  <!-- CHECKLIST -->
+
+  <div class="sec">
+    <div class="sec-lbl">daily intentions</div>
+
+```
+<div class="goal-item" onclick="togGoal('read')">
+  <div class="goal-icon">🕯</div>
+  <div class="goal-left">
+    <div class="goal-title" id="gt-read">read an article or book page</div>
+    <div class="goal-note">feed your mind daily</div>
+  </div>
+  <div class="gcheck" id="gc-read"></div>
+</div>
+
+<div class="goal-item" onclick="togGoal('phone')">
+  <div class="goal-icon">🌙</div>
+  <div class="goal-left">
+    <div class="goal-title" id="gt-phone">phone down by 12 AM</div>
+    <div class="goal-note">rest your mind, protect your sleep</div>
+  </div>
+  <div class="gcheck" id="gc-phone"></div>
+</div>
+
+<button class="save-btn" onclick="saveDay()">✦ &nbsp; save today's progress &nbsp; ✦</button>
+<div class="save-confirm" id="saveConfirm"></div>
+```
+
+  </div>
+
+  <div class="deco">· · ✦ · ·</div>
+
+  <!-- MONTHLY GRAPH -->
+
+  <div class="sec">
+    <div class="sec-lbl">monthly overview</div>
+    <div class="graph-card">
+      <div class="graph-header">
+        <div class="graph-title" id="graphTitle">—</div>
+        <div class="graph-nav">
+          <button class="nav-btn" onclick="prevMonth()">‹</button>
+          <div class="graph-month-lbl" id="graphMonthLbl">this month</div>
+          <button class="nav-btn" onclick="nextMonth()">›</button>
+        </div>
+      </div>
+      <div class="graph-wrap">
+        <canvas id="monthChart"></canvas>
+      </div>
+      <div class="graph-legend">
+        <div class="leg-item"><div class="leg-dot" style="background:#c4a0a8"></div>all 5 goals</div>
+        <div class="leg-item"><div class="leg-dot" style="background:#c4a96a"></div>good day (3–4)</div>
+        <div class="leg-item"><div class="leg-dot" style="background:#8aaa8a"></div>light day (1–2)</div>
+        <div class="leg-item"><div class="leg-dot" style="background:rgba(255,255,255,0.06)"></div>not logged</div>
+      </div>
+      <div class="graph-stats">
+        <div class="gstat"><div class="gstat-num" id="statBest">—</div><div class="gstat-lbl">best day</div></div>
+        <div class="gstat"><div class="gstat-num" id="statAvg">—</div><div class="gstat-lbl">daily avg</div></div>
+        <div class="gstat"><div class="gstat-num" id="statDays">—</div><div class="gstat-lbl">days logged</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">✦ &nbsp; be consistent · be gentle with yourself · grow slowly &nbsp; ✦</div>
+</div>
+
+<script>
+const now = new Date();
+const DN = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const MN = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const todayKey = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+document.getElementById('dateStr').textContent = `${DN[now.getDay()]}, ${MN[now.getMonth()]} ${now.getDate()}`;
+
+let monthData = {};
+
+// -- Persistent storage helpers (localStorage) --
+function loadAll() {
+  try {
+    const m = localStorage.getItem('goals_monthly');
+    if (m) monthData = JSON.parse(m);
+  } catch(e) {}
+  try {
+    const t = localStorage.getItem('goals_today_' + todayKey);
+    if (t) {
+      const s = JSON.parse(t);
+      if (s.steps !== undefined) { document.getElementById('stepsVal').value = s.steps; updSteps(); }
+      if (s.isRestDay) { isRestDay = false; togRest(); }
+      else if (s.workoutMins) { document.getElementById('workoutVal').value = s.workoutMins; updWorkout(); }
+      if (s.water !== undefined) { waterLevel = s.water; buildDrops(); updWaterDisplay(waterLevel * 0.25); }
+      if (s.read)  togGoal('read');
+      if (s.phone) togGoal('phone');
+    }
+  } catch(e) {}
+  drawChart();
+}
+
+function persist() {
+  try { localStorage.setItem('goals_monthly', JSON.stringify(monthData)); } catch(e) {}
+}
+
+function persistToday() {
+  const state = {
+    steps:       parseInt(document.getElementById('stepsVal').value) || 0,
+    workoutMins: parseInt(document.getElementById('workoutVal').value) || 0,
+    isRestDay:   isRestDay,
+    water:       waterLevel,
+    read:        goals.read,
+    phone:       goals.phone,
+  };
+  try { localStorage.setItem('goals_today_' + todayKey, JSON.stringify(state)); } catch(e) {}
+}
+
+let viewOffset = 0;
+
+// Steps
+function updSteps(){
+  const v=parseInt(document.getElementById('stepsVal').value)||0;
+  const p=Math.round(Math.min(v/6000,1)*100);
+  document.getElementById('stepsPct').textContent=p+'%';
+  document.getElementById('stepsBar').style.width=p+'%';
+  document.getElementById('stepsSub').innerHTML=v>=6000?`<span style="color:var(--sage)">✦ goal reached!</span>`:'goal · 6,000 steps';
+  recalc(); persistToday();
+}
+
+// Workout
+let isRestDay = false;
+function togRest(){
+  isRestDay = !isRestDay;
+  document.getElementById('workoutActive').style.display = isRestDay ? 'none' : 'block';
+  document.getElementById('restDayView').style.display  = isRestDay ? 'block' : 'none';
+  const btn = document.getElementById('restBtn');
+  btn.style.background = isRestDay ? 'rgba(196,137,106,0.18)' : 'rgba(196,137,106,0.08)';
+  btn.style.borderColor = isRestDay ? 'rgba(196,137,106,0.5)' : 'rgba(196,137,106,0.2)';
+  btn.textContent = isRestDay ? '✦ rest day on' : 'rest day';
+  recalc(); persistToday();
+}
+function updWorkout(){
+  const v=parseInt(document.getElementById('workoutVal').value)||0;
+  const p=Math.round(Math.min(v/30,1)*100);
+  document.getElementById('workoutPct').textContent=p+'%';
+  document.getElementById('workoutBar').style.width=p+'%';
+  document.getElementById('workoutSub').textContent=v>=30?'':'goal · 30 min';
+  const b=document.getElementById('workoutBanner');
+  v>=30?b.classList.add('show'):b.classList.remove('show');
+  recalc(); persistToday();
+}
+
+// Water drops
+let waterLevel=0;
+function buildDrops(){
+  const cont=document.getElementById('drops'); cont.innerHTML='';
+  for(let i=0;i<12;i++){
+    const d=document.createElement('div'); d.className='drop';
+    d.innerHTML=dropSVG(i<waterLevel);
+    d.onclick=()=>{waterLevel=i<waterLevel?i:i+1;syncWater();};
+    cont.appendChild(d);
+  }
+}
+function dropSVG(f){
+  const fill=f?'#c4a96a':'rgba(255,255,255,0.04)';
+  const stroke=f?'#c4a96a':'rgba(255,255,255,0.12)';
+  const glow=f?'filter:drop-shadow(0 0 5px rgba(196,169,106,0.5))':'';
+  return `<svg viewBox="0 0 30 38" fill="none" style="${glow}"><path d="M15 2 C15 2 3 16 3 24 C3 31 8.4 36 15 36 C21.6 36 27 31 27 24 C27 16 15 2 15 2Z" fill="${fill}" stroke="${stroke}" stroke-width="1.2"/></svg>`;
+}
+function syncWater(){
+  const l=waterLevel*0.25;
+  document.getElementById('waterVal').value=l.toFixed(2);
+  updWaterDisplay(l); buildDrops();
+}
+function updWater(){
+  const v=Math.min(parseFloat(document.getElementById('waterVal').value)||0,3);
+  waterLevel=Math.round(v/0.25);
+  updWaterDisplay(v); buildDrops();
+}
+function updWaterDisplay(v){
+  const p=Math.round(Math.min(v/3,1)*100);
+  document.getElementById('waterPct').textContent=p+'%';
+  document.getElementById('waterBar').style.width=p+'%';
+  document.getElementById('waterSub').textContent=Math.max(3-v,0)>0.01?`${Math.max(3-v,0).toFixed(2)}L to go`:'✦ goal reached!';
+  recalc(); persistToday();
+}
+buildDrops();
+
+// Checklist
+const goals={read:false,phone:false};
+function togGoal(k){
+  goals[k]=!goals[k];
+  document.getElementById('gc-'+k).innerHTML=goals[k]?'✦':'';
+  document.getElementById('gc-'+k).className='gcheck'+(goals[k]?' done':'');
+  document.getElementById('gt-'+k).className='goal-title'+(goals[k]?' done':'');
+  recalc(); persistToday();
+}
+
+// Score — out of 5
+let currentScore=0;
+function recalc(){
+  const stepsV=parseInt(document.getElementById('stepsVal').value)||0;
+  const workoutV=parseInt(document.getElementById('workoutVal').value)||0;
+  let done=0;
+  if(stepsV>=6000) done++;
+  if(isRestDay||workoutV>=30) done++;
+  if(waterLevel>=12) done++;
+  if(goals.read) done++;
+  if(goals.phone) done++;
+  currentScore=done;
+  document.getElementById('orbNum').textContent=done;
+  const circ=376.99;
+  document.getElementById('orbRing').style.strokeDashoffset=circ-circ*(done/5);
+  const msgs=[[5,'; all done — you showed up ✦'],[4,'; almost there, one more'],[3,'; you\'re doing beautifully'],[1,'; great start — keep going'],[0,'; start your day with intention']];
+  for(const[t,m] of msgs){if(done>=t){document.getElementById('orbMsg').textContent=m;break;}}
+}
+recalc();
+
+// Save day
+function saveDay(){
+  monthData[todayKey]=currentScore;
+  persist(); drawChart();
+  const c=document.getElementById('saveConfirm');
+  c.textContent=`✦ saved — ${currentScore} of 5 goals for today`;
+  c.style.opacity='1';
+  setTimeout(()=>{c.style.opacity='0';},3000);
+}
+
+// Chart
+let chartInstance=null;
+function getMonthDays(y,m){ return new Date(y,m+1,0).getDate(); }
+
+function drawChart(){
+  const d=new Date(now.getFullYear(),now.getMonth()+viewOffset,1);
+  const yr=d.getFullYear(), mo=d.getMonth();
+  const days=getMonthDays(yr,mo);
+  const MNs=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  document.getElementById('graphTitle').textContent=`${MN[mo]} ${yr}`;
+  const isCurrent=(yr===now.getFullYear()&&mo===now.getMonth());
+  document.getElementById('graphMonthLbl').textContent=isCurrent?'this month':`${MNs[mo]} ${yr}`;
+
+  const labels=[],scores=[],colors=[],borderColors=[];
+  let best=0,total=0,logged=0;
+
+  for(let day=1;day<=days;day++){
+    const key=`${yr}-${String(mo+1).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
+    const isFuture=new Date(yr,mo,day)>now&&key!==todayKey;
+    labels.push(day);
+    if(isFuture){
+      scores.push(null); colors.push('transparent'); borderColors.push('transparent');
+    } else {
+      const s=monthData[key]??null;
+      scores.push(s);
+      if(s!==null){
+        best=Math.max(best,s); total+=s; logged++;
+        const ratio=s/5;
+        if(ratio>=0.9)      { colors.push('rgba(196,160,168,0.88)'); borderColors.push('#c4a0a8'); }
+        else if(ratio>=0.6) { colors.push('rgba(196,169,106,0.78)'); borderColors.push('#c4a96a'); }
+        else if(ratio>=0.2) { colors.push('rgba(138,170,138,0.65)'); borderColors.push('#8aaa8a'); }
+        else                { colors.push('rgba(155,122,184,0.45)'); borderColors.push('#9b7ab8'); }
+      } else {
+        colors.push('rgba(255,255,255,0.04)'); borderColors.push('rgba(255,255,255,0.07)');
+      }
+    }
+  }
+
+  document.getElementById('statBest').textContent=logged?`${best}/5`:'—';
+  document.getElementById('statAvg').textContent=logged?(total/logged).toFixed(1):'—';
+  document.getElementById('statDays').textContent=logged||'—';
+
+  const canvas=document.getElementById('monthChart');
+  const dpr=window.devicePixelRatio||1;
+  const W=canvas.parentElement.clientWidth, H=180;
+  canvas.width=W*dpr; canvas.height=H*dpr;
+  canvas.style.width=W+'px'; canvas.style.height=H+'px';
+  const ctx=canvas.getContext('2d');
+  ctx.scale(dpr,dpr);
+
+  const padL=28,padR=10,padT=16,padB=28;
+  const chartW=W-padL-padR, chartH=H-padT-padB;
+  const gap=chartW/days;
+  const barW=Math.max(2,gap-2.5);
+
+  // grid lines
+  for(let v=0;v<=5;v++){
+    const y=padT+chartH-(v/5)*chartH;
+    ctx.strokeStyle='rgba(255,255,255,0.05)'; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(padL+chartW,y); ctx.stroke();
+    if(v%1===0){
+      ctx.fillStyle='rgba(200,190,180,0.22)';
+      ctx.font=`italic 9px 'Crimson Text',serif`;
+      ctx.textAlign='right';
+      ctx.fillText(v,padL-5,y+3);
+    }
+  }
+
+  // bars
+  scores.forEach((s,i)=>{
+    if(s===null||colors[i]==='transparent') return;
+    const x=padL+i*gap+(gap-barW)/2;
+    const bH=(s/5)*chartH;
+    const y=padT+chartH-bH;
+    const r=Math.min(4,barW/2);
+    ctx.beginPath();
+    if(bH>0){
+      ctx.moveTo(x+r,y);
+      ctx.lineTo(x+barW-r,y);
+      ctx.quadraticCurveTo(x+barW,y,x+barW,y+r);
+      ctx.lineTo(x+barW,y+bH);
+      ctx.lineTo(x,y+bH);
+      ctx.lineTo(x,y+r);
+      ctx.quadraticCurveTo(x,y,x+r,y);
+    }
+    ctx.fillStyle=colors[i]; ctx.fill();
+    if(s>=5){ ctx.shadowColor=borderColors[i]; ctx.shadowBlur=10; ctx.fill(); ctx.shadowBlur=0; }
+  });
+
+  // x labels
+  ctx.fillStyle='rgba(200,190,180,0.28)';
+  ctx.font=`italic 9px 'Crimson Text',serif`;
+  ctx.textAlign='center';
+  labels.forEach((l,i)=>{
+    if(l===1||l%5===0||l===labels.length){
+      ctx.fillText(l,padL+i*gap+gap/2,H-padB+14);
+    }
+  });
+
+  // today line
+  if(isCurrent){
+    const tn=now.getDate();
+    const x=padL+(tn-1)*gap+gap/2;
+    ctx.strokeStyle='rgba(196,160,168,0.35)'; ctx.lineWidth=1;
+    ctx.setLineDash([3,3]);
+    ctx.beginPath(); ctx.moveTo(x,padT); ctx.lineTo(x,padT+chartH); ctx.stroke();
+    ctx.setLineDash([]);
+  }
+}
+
+function prevMonth(){ viewOffset--; drawChart(); }
+function nextMonth(){ if(viewOffset<0){viewOffset++;drawChart();} }
+
+loadAll();
+window.addEventListener('resize',drawChart);
+</script>
+
+</body>
+</html>
